@@ -1,33 +1,170 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Madhusri | Portfolio</title>
 </head>
+
 <body>
+
+    <!-- Header and Navigation -->
     <header>
-        <h1>
-            MADHUSRI R
-        </h1>
-        <NAV>
-            <a href="/">Home</a>
-            <a href="about.html">About me</a>
-            <a href="skills.html">Skills</a>
-            <a href="project.html">Projects</a>
-            <a href="education.html">Education</a>
-            
-            <a href="contact.html">Contact Form</a>
-        </NAV>
+        <h1>Madhusri R</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
+
+    <!-- Main Content -->
     <main>
-        <H1>WELCOME TO MY PORTFOLIO</H1>
-        <P>Explore my education, skills and projects</P>
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome to My Portfolio</h2>
+            <p>Explore my education, skills and projects.</p>
+            <p>Hi, I am Madhusri. I am an aspiring software developer.</p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                I am currently pursuing my final year
+                B.Tech in Information Technology.
+            </p>
+
+            <p>
+                I am interested in software development
+                and continuously improving my technical skills.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>SQL</li>
+                <li>MySQL</li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <article>
+                <h3>Library Management System</h3>
+                <p>
+                    A Java-based application for managing
+                    library books and student records.
+                </p>
+            </article>
+
+            <article>
+                <h3>Vehicle Rental Management System</h3>
+                <p>
+                    A Java and MySQL application for
+                    managing vehicle rentals and returns.
+                </p>
+            </article>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2>My Education</h2>
+
+            <table>
+                <caption>Educational Qualifications</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">S.No</th>
+                        <th scope="col">Institution</th>
+                        <th scope="col">Qualification</th>
+                        <th scope="col">Percentage / CGPA</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Government High School</td>
+                        <td>10th Standard</td>
+                        <td>All Pass</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Government Higher Secondary School</td>
+                        <td>12th Standard</td>
+                        <td>81.33%</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Erode Sengunthar Engineering College</td>
+                        <td>B.Tech - Information Technology</td>
+                        <td>8.4 CGPA</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message"
+                              placeholder="Enter your message"
+                              required></textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
     </main>
+
+    <!-- Footer -->
     <footer>
-        Copyright 2026
-        <p>madhusri@gmail.com</p>
-        <p>India, Tamil Nadu</p>
+        <p>Copyright &copy; 2026 Madhusri R</p>
+        <p>Email: madhusri@gmail.com</p>
+        <p>Location: Tamil Nadu, India</p>
     </footer>
+
 </body>
 </html>
